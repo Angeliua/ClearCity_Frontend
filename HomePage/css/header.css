@@ -1,0 +1,88 @@
+.header {
+    position: relative;
+    background-image: url('../images/main-pic-dark.jpg');
+    background-size: 100% auto;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.for-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: -1;
+}
+
+.header-image {
+    width: 100%;
+    background-size: 100% auto;
+    background-position: center;
+}
+
+.header-nav {
+    max-width: 90%;
+    margin: 0 auto;
+    padding: clamp(10px, 2vw, 40px) 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+} 
+
+.header-organisation {
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: clamp(12px, 2vw, 32px);
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: clamp(20px, 2vw, 70px);
+}
+
+.header-link {
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: clamp(8px, 2vw, 18px);
+}
+
+.header-link:hover {
+    text-decoration: underline;
+}
+
+.header-send {
+    background: transparent;
+    padding: clamp(6px, 1vw, 16px) clamp(8px, 1vw, 32px);
+    border-radius: 28px;
+    color: #fff;
+    border: 1px solid #fff;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: clamp(8px, 2vw, 18px);
+}
+
+.header-send:hover{
+    cursor: pointer;
+    backdrop-filter: blur(2.5px);
+}
+
+/* @media (max-width: 995px) {
+    .header {
+        background-size: auto 100%;
+    }
+} */
+
+@media (max-width: 340px) {
+    .header {
+        background-size: auto 100%;
+    }
+}

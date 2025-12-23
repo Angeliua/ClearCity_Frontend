@@ -1,0 +1,200 @@
+@import url('reset.css');
+@import url('./header.css');
+@import url('./footer.css');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+.main-info {
+    margin-top: clamp(30px, 10vw, 150px);
+    margin-left: clamp(5vw, 10vw, 80vw);
+    margin-right: clamp(5vw, 10vw, 80vw);
+}
+
+h1 {
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    font-size: clamp(18px, 7vw, 75px);
+    margin-bottom: clamp(8px, 2vw, 30px);
+    line-height: clamp(23px, 7vw, 90px);
+}
+
+.main-info > p {
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: clamp(8px, 2vw, 24px);
+}
+
+.main-send {
+    margin-top: clamp(30px, 10vw, 130px);
+    margin-bottom: clamp(16px, 5vw, 80px);
+    padding: clamp(8px, 2vw, 16px) clamp(16px, 2vw, 32px);
+    border-color: transparent;
+    background-color: #32911D;
+    border-radius: 28px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: clamp(12px, 2vw, 18px);
+    color: white;
+}
+
+.main-send {
+    cursor: pointer;
+}
+
+.main-send:hover {
+    background: rgb(31, 124, 10);
+} 
+
+.how-it-works {
+    margin-top: clamp(0px, 15vw, 100px);
+    margin-bottom: clamp(28px, 20vw, 120px);
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: clamp(14px, 6vw, 48px);
+    color: #1E1E1E;
+    text-align: center;
+}
+
+.containers {
+    margin-bottom: clamp(40px, 15vw, 180px);
+    display: flex;
+    flex-flow: row wrap;
+    gap: 50px;
+    justify-content: center;
+    align-items: baseline;
+}
+
+.working-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-left: clamp(1px, 2vw, 10px);
+    margin-right: clamp(1px, 2vw, 10px);
+    padding-bottom: clamp(5px, 5vw, 45px);
+    border: 2px solid #1E1E1E;
+    border-radius: 40px;
+    width: clamp(150px, 70vw, 330px);
+    height: clamp(250px, 70vw, 420px);
+}
+
+.icon-in-circle {
+  width: clamp(50px, 20vw, 100px);
+  height: clamp(50px, 20vw, 100px);
+  /* margin: clamp(25px, 40vw, 55px) clamp(25px, 40vw, 105px) clamp(20px, 20vw, 45px) clamp(25px, 40vw, 105px); */
+  margin-top: clamp(25px, 10vw, 55px);
+  margin-bottom: clamp(20px, 10vw, 45px);
+  border-radius: 50%;
+  background-color: #E7E7E7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-in-circle > img {
+    height: clamp(23px, 10vw, 46px);
+    width: auto;
+    object-fit: cover;
+}
+
+.working-heading3 {
+    text-align:center;
+    margin-bottom: 25px;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    color: #1E1E1E;
+    font-size: clamp(12px, 4vw, 24px);
+}
+
+.working-container > p {
+    margin-left: clamp(20px, 10vw, 30px);
+    margin-right: clamp(20px, 10vw, 30px);
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    line-height: clamp(10px, 7vw, 30px);
+    color: #1E1E1E;
+    text-align: justify;
+    font-size: clamp(10px, 3vw, 18px);
+}
+
+.purity-containers{
+    display: flex;
+    flex-direction: column;
+}
+
+.odd-container {
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.odd-container > img {
+    width: 50%;
+}
+
+.odd-container > p {
+    margin-left: clamp(20px, 10vw, 130px);
+    margin-right: clamp(20px, 10vw, 110px);
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: clamp(10px, 2vw, 32px);
+    color: #1E1E1E;
+    text-align: left;
+    line-height: clamp(15px, 2vw, 40px);
+}
+
+.even-container {
+    display: flex;
+    align-items: center;
+    text-align: right;
+}
+
+.even-container > img {
+    width: 50%;
+}
+
+.even-container > p {
+    margin-left: clamp(20px, 10vw, 130px);
+    margin-right: clamp(20px, 10vw, 110px);
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: clamp(10px, 2vw, 32px);
+    color: #1E1E1E;
+    text-align: left;
+    line-height: clamp(15px, 2vw, 40px);
+}
+
+@media (max-width: 42px) {
+    .working-container {
+        width: 270px;
+        height: 300px;
+    }
+}

@@ -1,0 +1,111 @@
+/* font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: clamp(12px, 2vw, 32px); */
+* {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: clamp(50px, 20vw, 140px);
+    /* background: rgba(5, 184, 47, 0.3); */
+}
+
+.main-container {
+    width: clamp(250px, 40vw, 450px);
+}
+
+.main-container h1 {
+    margin-bottom: clamp(10px, 10vw, 50px);
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size: clamp(18px, 15vw, 26px);
+    color: #1E1E1E;
+}
+
+.input-box {
+    height: 70px;
+}
+
+.input-box input {
+    width: 100%;
+    background: white;
+    border-radius: 30px;
+    padding: 20px 20px;
+    border: 2px solid #979797;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: clamp(10px, 8vw, 16px);
+    color:#1E1E1E;
+}
+
+input:focus {
+    outline: rgb(31, 124, 10);
+    border: 2px solid rgb(31, 124, 10);
+}
+
+input::placeholder {
+    color: #979797;
+}
+
+.textarea-box textarea{
+    width: 100%;
+    background: white;
+    border-radius: 30px;
+    padding: 20px 20px;
+    border: 2px solid #979797;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: clamp(10px, 8vw, 16px);
+    color: #1E1E1E;
+}
+
+textarea {
+    resize: none;
+}
+
+textarea:focus {
+    outline: rgb(31, 124, 10);
+    border: 2px solid rgb(31, 124, 10);
+}
+
+textarea::placeholder {
+    color: #979797;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 20px 20px;
+    width: 100%;
+    border-radius: 30px;
+    border: none;
+    background: #32911D;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: clamp(10px, 8vw, 18px);
+    color:#fff;
+}
+
+button:hover {
+    cursor: pointer;
+    background: rgb(31, 124, 10);
+}
+
+a.text:active, a.text:hover, a.text {
+    text-decoration: none;
+}
